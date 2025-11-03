@@ -103,7 +103,7 @@
 | **OSS / BSS**  | *Operations / Business Support Systems* | The carrier’s backend for network management and billing.                  |
 
 ---
-Short answer: the real provisioning / programming of IMSI, ICCID, carrier profiles, and other live identifiers isn’t done in the general “test” menu — it’s handled by carrier/OEM service tools or the phone’s provisioning pages (or by the carrier over-the-air). You can *view* status in the phone’s test menus, but actual provisioning requires either the carrier’s provisioning server, an OEM service/programming tool, or the eSIM QR/profile workflow.
+The real `provisioning / programming` of IMSI, ICCID, carrier profiles, and other live identifiers isn’t done in the general “test” menu — it’s handled by carrier/OEM service tools or the phone’s provisioning pages (or by the carrier over-the-air). You can *view* status in the phone’s test menus, but actual provisioning requires either the carrier’s provisioning server, an OEM service/programming tool, or the eSIM QR/profile workflow.
 
 Here’s what actually does the work and where to look (safe, practical guidance):
 
