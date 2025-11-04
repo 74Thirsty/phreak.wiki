@@ -1,113 +1,65 @@
-Welcome to the phreak wiki!
-# 🌟 PHREAK v5 Operator Quickstart
+# Android_Hacking
+![GitHub last commit](https://img.shields.io/github/last-commit/AzimsTech/Android_Hacking)
+![Site cover](cover.png)
 
-Welcome to your PHREAK v5 control tower! This guide is written to feel like a teammate sitting beside you, walking through the first launch with plenty of context and gentle guardrails. By the end you will have the control tower running, logging, and ready to accept demo commands.
+# Index
+- [🛠 Tools](Tools)
+    - [ADB & Fastboot](https://chocolatey.org/packages/adb)
+    - [Odin](Tools/Odin3_v3.14.1.rar)
+    - [QPST (Qualcomm Product Support Tools)](Tools/QPST_2.7.473.zip)
+    - [Xiaomi ADB/Fastboot Tools](https://github.com/Szaki/XiaomiADBFastbootTools/releases)
+    - [Miflash Pro (official mirror)](http://miuirom.xiaomi.com/rom/u1106245679/4.3.1129.28/miflash_pro-en-4.3.1129.28.zip)
+    - [Mi Unlock (official mirror)](http://miuirom.xiaomi.com/rom/u1106245679/3.5.1108.44/miflash_unlock-en-3.5.1108.44.zip)
+    - [SP Flash Tool (MTK)](Tools/SP_Flash_Tool_exe_Windows_v5.1916.00.000.zip)
+    - [Sony Mobile Flasher/Flashtool (official mirror)](http://www.flashtool.net/downloads.php)
+    - [Oppo/Oneplus .ozip Firmware decrypter](https://github.com/bkerler/oppo_ozip_decrypt)
+        - [Detailed information/Tutorial](https://bkerler.github.io/reversing/2019/04/24/the-game-begins/)
+    - [MTK Bypass Universal Windows ](https://megafon929.github.io/mtk) - Bypass SP flash tool Authentication by [megafon929](https://github.com/megafon929)
+    - [SamFirm Tool A.I.O](https://forum.xda-developers.com/t/tool-samfirm-a-i-o-tools-firmware-downloader-mtp-bypass-frp.4210103/) - Download firmware, bypass FRP for Samsung devices
+    - [HISuite-Proxy](https://github.com/ProfessorJTJ/HISuite-Proxy) - Manipulating the firmware source of HiSuite for Huawei.
+    - [Research Download](Tools/RESEARCHDOWNLOAD_R21.0.0001.rar) - Flash tool for Unisoc Spreadtrum devices.
 
----
 
-## 1. Before you dive in
 
-| What you need | Why it matters |
-| --- | --- |
-| **Python 3.10 or newer** | The control tower uses modern dataclasses, enums, and asyncio patterns. |
-| **pip / virtualenv** | Keeps PHREAK's dependencies tidy and separate from the rest of your machine. |
-| **Git** | To clone the repository. |
-| **Optional: ADB/Fastboot** | Only required if you plan to talk to physical devices right away. |
+- [💿 Drivers](Drivers)
+    - [Android OEM USB Driver List](https://developer.android.com/studio/run/oem-usb#Drivers)
+    - [Samsung USB Driver](Drivers/SAMSUNG_USB_Driver_for_Mobile_Phones.exe)
+    - [QDLoader HS-USB Driver](Drivers/QDLoader_HS-USB_Driver.zip)
+    - [Unisoc Spreadtrum Driver](Drivers/Unisoc_Spreadtrum_Driver.rar) 
+    <!-- - [MTK Android USB Driver](Drivers/MTK_Android_USB_Driver.zip) -->
 
-PHREAK will create its working folders under `~/.phreak` the first time it boots. That includes the audit log, vault, firmware cache, backups, and plugin directories so everything is grouped in one predictable home base.【F:phreak_v5/config.py†L9-L44】
+- [🔑 Bypassing FRP Lock](Bypassing%20FRP%20Lock)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.mi.com/" width="16px" height="16px"> [Second Space Method (Xiaomi Redmi 10C MIUI13/14)](./Bypassing%20FRP%20Lock/Redmi-10C-Second-Space/readme.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.mi.com/" width="16px" height="16px"> [Sim Lock Method (Xiaomi Redmi 13C HyperOS/MIUI14)](Bypassing%20FRP%20Lock/SIMLock-SecondSpace-Redmi13C.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.mi.com/" width="16px" height="16px"> [SD Card Method (Xiaomi Redmi 9A MIUI V12.5)](./Bypassing%20FRP%20Lock/Redmi-9A/readme.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.oppo.com/" width="16px" height="16px"> [Bypassing FRP on Oppo A15 (SP Flash Tool+MTK Bypass)](/Bypassing%20FRP%20Lock/Oppo-A15-with-MTK_Bypass/readme.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.samsung.com/" width="16px" height="16px"> [Combination File Method (Samsung)](Bypassing%20FRP%20Lock/Combination%20File%20Method%20(Samsung).md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://online.mediatek.com/Public%20Documents/Forms/AllItems.aspx" width="16px" height="16px"> [Formatting FRP Partition (Mediatek)](Bypassing%20FRP%20Lock/Mediatek.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.vivo.com/" width="16px" height="16px"> [VIVO EasyShare method (tested on Android 13)](https://www.youtube.com/watch?v=cC8wyIs4oY8)
+-  [🔑 Forgot Password](Forgot%20password)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.samsung.com/" width="16px" height="16px"> [Factory Reset OneUI 3.x (Samsung)](Forgot%20Password/Factory_Reset_OneUI3.x.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.realme.com/" width="16px" height="16px"> [Remove Lockscreen/Factory Reset Realme C21Y (Unisoc Spreadtrum)](Forgot%20Password/Remove_Lockscreen_Realme_C21Y.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.sonymobile.com/" width="16px" height="16px"> [Bypassing My Xperia Theft Protection (Sony)](Forgot%20Password/Bypassing_My_Xperia_Theft_Protection.md)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.vivo.com/" width="16px" height="16px"> [EDL Mode Method (Vivo) - Qualcomm SoC only](Forgot%20Password/EDL%20Mode%20Method%20(Vivo).md)
+    - ~~<img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.mi.com/" width="16px" height="16px"> [Bypassing Mi Account Lock (Temporary Solution) - Qualcomm SoC only](#)~~ (dead link)
+    - <img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.oppo.com/" width="16px" height="16px"> [Finding Device Model Number When Phone is Locked (Oppo)](Forgot%20Password/Find-device-model-number.md)
+    - ~~<img src="http://s2.googleusercontent.com/s2/favicons?domain_url=https://www.mi.com/" width="16px" height="16px"> [Modified MIUI Firmware for Bypassing Mi Account Lock) - Qualcomm SoC only](#)~~ (dead link)
+- [⚙ Tweaks](Tweaks)
+    - [Block Android OEMs Data Collection + Ads](Tweaks/Unified%20hosts.md)
+    - [Build.prop Tweaks](Tweaks/Build.prop%20Tweaks.md)
+    - [Magisk Modules](Tweaks/Magisk%20Modules/readme.md)
+        - [Sysconfig Patcher](Tweaks/Magisk%20Modules/readme.md#Sysconfig-Patcher)
+        - [Debloater (Terminal Emulator)](Tweaks/Magisk%20Modules/readme.md#debloater-terminal-emulator)
 
-> **Heads-up on crypto**: If you install the `cryptography` package, the secret vault automatically upgrades to Fernet encryption. Otherwise it transparently falls back to the built-in XOR cipher—fine for demos, but not recommended for production secrets.【F:phreak_v5/core/vault.py†L13-L112】
-
----
-
-## 2. Grab the code and set up your sandbox
-
-```bash
-# Clone and step into the repo
-git clone https://github.com/your-org/phreak.git
-cd phreak
-
-# Create an isolated Python environment
-python -m venv .venv
-source .venv/bin/activate
-
-# Install helpful dependencies
-python -m pip install --upgrade pip
-python -m pip install cryptography rich
-```
-
-Feel free to add any other tooling you like (linting, type checking, etc.) once you're comfortable.
-
----
-
-## 3. Meet the control tower
-
-The `PhreakControlTower` class wires together every subsystem—connections, policy checks, audit logging, telemetry, vault, firmware handling, backups, ML diagnostics, plugins, and the device graph.【F:phreak_v5/__init__.py†L53-L130】 A quick bootstrap call prepares the filesystem, spins up the audit log, and seeds the vault.【F:phreak_v5/__init__.py†L185-L194】
-
-The snippet below launches the tower, registers a loopback demo device, loads any plugins it finds, and fires a sample command through the loopback connector:
-
-```bash
-python - <<'PY'
-import asyncio
-from phreak_v5 import PhreakControlTower
-from phreak_v5.core.connection import LoopbackConnector
-from phreak_v5.models import CommandRequest, Device
-
-# Create the tower and prepare storage (audit log, vault, caches)
-tower = PhreakControlTower()
-tower.bootstrap()
-
-# Register a friendly demo device routed through the loopback connector
-demo_device = Device(device_id="demo-emu-01", connection_uri="loopback://demo")
-tower.register_devices([demo_device])
-tower.connection_matrix.bind_connector("demo-emu-01", LoopbackConnector())
-
-# Optionally discover community plugins in ~/.phreak/plugins
-tower.load_plugins()
-
-async def main():
-    request = CommandRequest(
-        action="diagnostics.ping",
-        device_ids=("demo-emu-01",),
-        requested_by="quickstart",
-    )
-    await tower.dispatch(request)
-
-asyncio.run(main())
-print("🎉 Control tower is awake and responding!")
-PY
-```
-
-Behind the scenes, the command router streams everything through the policy engine, connection matrix, and telemetry bus so the audit log captures the entire story.【F:phreak_v5/__init__.py†L172-L194】【F:phreak_v5/core/connection.py†L68-L146】
-
----
-
-## 4. Check your new HQ
-
-After the quickstart script runs, take a peek at the working directory under `~/.phreak`:
-
-```bash
-ls ~/.phreak
-```
-
-You should spot:
-
-- `audit.log.jsonl` – append-only command history ready for compliance exports.
-- `vault.json` – secret storage (encrypted if `cryptography` is installed).
-- `firmware/` and `backups/` – staging areas for future operations.
-- `plugins/` – drop-in folder for JSON manifest plugins.
-
-These locations come straight from the default `ControlTowerConfig`, so if you ever need a different layout, override the config when instantiating the tower.【F:phreak_v5/config.py†L9-L59】
-
----
-
-## 5. Next adventures
-
-1. **Add real devices** – Swap the loopback connector for your actual transport layer and register devices with meaningful `connection_uri` values.【F:phreak_v5/core/connection.py†L78-L145】
-2. **Tune policies** – Feed custom `PolicyRule` objects into the tower constructor to enforce lab-specific guardrails before commands fire.【F:phreak_v5/__init__.py†L56-L87】
-3. **Schedule backups & ingest firmware** – Use `schedule_backup` and `ingest_firmware` to build a safety net before running risky operations.【F:phreak_v5/__init__.py†L185-L213】
-4. **Build dashboards** – Tap into the telemetry bus to power status boards or alerts as your fleet grows.【F:phreak_v5/__init__.py†L62-L131】
-
-Wherever you head next, the tower keeps emitting telemetry and logging every decision so you always have a trustworthy paper trail.
-
-Happy launching, and welcome to PHREAK v5! 🚀
+- ⌨ [Usefull ADB commands](Useful%20ADB%20Commands)
+- 🔧 [Modded Apps & System Tools](Modded%20Apps%20&%20System%20Tools)
+    - [Modded Apps](Modded%20Apps%20%26%20System%20Tools#Modded-Apps)
+        - [TwitchMod](Modded%20Apps%20%26%20System%20Tools#TwitchMod)
+        - [YouTube Vanced](Modded%20Apps%20%26%20System%20Tools#Youtube-Vanced)
+        - [Google Camera Port](Modded%20Apps%20%26%20System%20Tools#Google-Camera-Port)
+    - [System Tools](Modded%20Apps%20%26%20System%20Tools#System-Tools)
+        - [Qct Modem Capabilities](Modded%20Apps%20%26%20System%20Tools#Qct-Modem-Capabilities)
+<!--stackedit_data:
+eyJoaXN0b3J5IjpbMjEyNDQyOTk3NSwtMTA0NzA1NzIwNiwtMj
+k0MDQ3NjA3XX0=
+-->
