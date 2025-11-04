@@ -1,6 +1,5 @@
 # Android_Hacking
-![GitHub last commit](https://img.shields.io/github/last-commit/AzimsTech/Android_Hacking)
-![Site cover](cover.png)
+[![cover.png](https://i.postimg.cc/Zn13rM3w/cover.png)](https://postimg.cc/jn4LTvMf)![Site cover](cover.png)
 
 # Index
 - [🛠 Tools](Tools)
