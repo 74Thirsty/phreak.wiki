@@ -1,5 +1,4 @@
-# Android_Hacking
-[![cover.png](https://i.postimg.cc/Zn13rM3w/cover.png)](https://postimg.cc/jn4LTvMf)![Site cover](cover.png)
+[![cover.png](https://i.postimg.cc/Zn13rM3w/cover.png)](https://postimg.cc/jn4LTvMf)
 
 # Index
 - [🛠 Tools](Tools)
